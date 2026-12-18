@@ -7,6 +7,8 @@
   - IEEE Transactions on Geoscience and Remote Sensing, vol. 64, pp. 1-14
   - https://ieeexplore.ieee.org/document/11774878
   - DOI：10.1109/TGRS.2026.3750339.
+  - checkpoints: https://pan.baidu.com/s/14tpm-FEsZLKwX40lode_Fg?pwd=mmmf 提取码: mmmf 
+
     
 
 ![](results_img/Fig1.png)
